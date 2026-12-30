@@ -1,0 +1,17 @@
+[Desktop Entry]
+Type=Application
+Version=1.0
+Name=مدیریت مالی شخصی
+Name[fa]=مدیریت مالی شخصی
+Name[en]=Personal Finance
+GenericName=Personal Finance Tracker
+GenericName[fa]=دفترچه درآمد و هزینه
+Comment=دفترچه ساده و کاملاً آفلاین درآمد و هزینه
+Comment[en]=Simple offline income and expense tracker
+Exec=/opt/personal-finance/personal-finance
+Icon=personal-finance
+Terminal=false
+Categories=Office;Finance;
+Keywords=finance;budget;expense;income;accounting;مالی;بودجه;هزینه;درآمد;
+StartupNotify=true
+StartupWMClass=personal-finance
